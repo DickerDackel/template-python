@@ -100,4 +100,7 @@ os.chdir(dest)
 subprocess.run( 'uv venv'.split())
 subprocess.run(f'uv pip install -r {requirements}'.split())
 subprocess.run( 'uv pip install -r docs/requirements.txt'.split())
-subprocess.run( 'uv pip install -e .'.split())
+try:
+    subprocess.run( 'uv pip install -e .'.split())
+except Exception:
+    print('With the given package name, building as of now fails.  Please fix the entry point in pyproject.toml')
