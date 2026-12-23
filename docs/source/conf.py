@@ -6,6 +6,15 @@
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
+# Find source for docstrings without installing the package
+import sys
+from pathlib import Path
+
+# RTDs working directory when building is where conf.py sits
+sys.path.insert(0, str((Path() / '..' / '..' / 'src').resolve()))
+p = Path()
+
+
 project = 'FIXME'
 copyright = '2026, Michael "Dicker Dackel" Lamertz'
 author = 'Michael "Dicker Dackel" Lamertz'

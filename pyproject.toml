@@ -21,12 +21,17 @@ license-files = ["LICENSE"]
 dependencies = [ ]
 
 [dependency-groups]
-docs = [
+build = [
     "build",
     "setuptools",
+]
+
+docs = [
+    "furo",
     "sphinx",
     "sphinx-autobuild",
-    "furo",
+    "enum-tools[sphinx]",
+    "sphinx-autodoc-typehints",
 ]
 
 [project.scripts]

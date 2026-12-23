@@ -1,5 +1,12 @@
-!ddframework
-!lfo
-!pgcooldown
-!rpeasings
-!tinyecs
+!ddframework.git
+!lfo.git
+!patternengine.git
+!pgcooldown.git
+!rpeasings.git
+!tinyecs.git
+!tinyecs-compsys.git
+!tinyecs-compsys-base.git
+!tinyecs-compsys-dynamics.git
+!tinyecs-compsys-sdl2.git
+!tinyecs-compsys-patternengine.git
+!nova-physics-python.git

@@ -1,6 +1,7 @@
 build
+furo
 setuptools
 sphinx
-myst-parser
-furo
-tinyecs
+sphinx-autobuild
+enum-tools[sphinx]
+sphinx-autodoc-typehints
